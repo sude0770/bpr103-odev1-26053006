@@ -1,0 +1,37 @@
+# BPR 103 Ödev 1 – Sahil Kafesi Web Sitesi
+
+- Ders Kodu: BPR 103
+- Ders Adı: Web Tasarımı ve Kodlama
+- Dönem: 2026-2027 Güz
+- Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
+- Ödev No: 1
+- Ödev Adı: Sahil Kafesi Web Sitesi
+- Öğrenci Adı Soyadı: Sude Etyemez
+- Öğrenci No: 26053006
+- Program: Bilgisayar Programcılığı
+- GitHub Kullanıcı Adı: sude0770
+- GitHub Repo Linki: https://github.com/sude0770/bpr103-odev1-26053006
+- Yayın Adresi: https://sude0770.github.io/bpr103-odev1-26053006/
+
+## Kafe hakkında
+Golden Hour, gün batımından ilham alan eğitim amaçlı hayali bir sahil kafesi web sitesidir. Menüde 10 kategoride 84 örnek ürün bulunur.
+
+## Ekran görüntüleri
+Mobil ve masaüstü ekran görüntüleri test aşamasında `ekran-goruntuleri/` klasörüne eklenecektir.
+
+## Özellikler
+- Dört sayfa ve mobil gezinme
+- 84 örnek ürün, 10 kategori, arama ve filtreleme
+- Sepete ekleme, adet artırma/azaltma, sepeti temizleme
+- localStorage ile sepet, tema ve örnek rezervasyon kayıtları
+- Tarih ve kişi sayısı denetimli rezervasyon formu, talep iptali
+- Açık/koyu tema, 768px ve 1024px kırılma noktaları
+
+## Kullanılan teknolojiler
+HTML5, CSS3 (Flexbox, Grid, medya sorguları), JavaScript ES modülleri, Web Storage API.
+
+## Kaynaklar ve lisanslar
+Haricî görsel veya yazı tipi kullanılmamıştır. Görsel öğeler metin ve Unicode emoji ile oluşturulmuştur. Sistem yazı tipleri kullanılır.
+
+## Not
+Bu eğitim projesinde sipariş veya rezervasyon gerçek bir işletmeye iletilmez. Kayıtlar yalnızca ziyaretçinin tarayıcısında tutulur. Gerçek uygulamada sunucu tarafı doğrulama gereklidir.
