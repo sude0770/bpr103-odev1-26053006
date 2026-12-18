@@ -10,7 +10,7 @@
 body{font-family:"DM Sans",Arial,sans-serif;letter-spacing:.005em}
 h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.025em}
 .logo{font-size:1.65rem}.site-header{box-shadow:0 3px 18px #0b1c2925}
-.hero{min-height:78vh;background:linear-gradient(90deg,rgba(12,31,47,.77),rgba(36,31,41,.45),rgba(67,37,31,.30)),url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=2000&q=85") center 52%/cover no-repeat}
+.hero{min-height:78vh;background:linear-gradient(90deg,rgba(12,31,47,.77),rgba(36,31,41,.45),rgba(67,37,31,.30)),url("https://unsplash.com/photos/pL7xdywAdqg/download?force=true&w=2000") center 52%/cover no-repeat}
 .hero-content{max-width:850px;text-shadow:0 2px 16px #0006}
 .hero h1{font-weight:500;font-size:clamp(3rem,7vw,6.1rem)}
 .hero p{max-width:610px;margin:1.3rem auto;font-size:1.12rem}
@@ -36,3 +36,6 @@ h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.025
 @media(min-width:768px){.story-layout{grid-template-columns:1fr 1fr}.photo-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:480px){.hero{min-height:68vh}.hero h1{font-size:2.65rem}.photo-strip{grid-template-columns:1fr}.site-header{gap:.5rem}.logo{font-size:1.3rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cards article{transition:none}}
+
+/* Sahil kafesi terası kadrajı */
+.hero{background-position:center center;background-color:#26475b}
