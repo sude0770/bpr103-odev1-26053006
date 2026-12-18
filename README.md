@@ -31,7 +31,10 @@ Mobil ve masaüstü ekran görüntüleri test aşamasında `ekran-goruntuleri/` 
 HTML5, CSS3 (Flexbox, Grid, medya sorguları), JavaScript ES modülleri, Web Storage API.
 
 ## Kaynaklar ve lisanslar
-Haricî görsel veya yazı tipi kullanılmamıştır. Görsel öğeler metin ve Unicode emoji ile oluşturulmuştur. Sistem yazı tipleri kullanılır.
+Fotoğraflar Unsplash üzerinden bağlantıyla yüklenmektedir (https://unsplash.com/license). Kullanılan fotoğraf kimlikleri ve kaynak adresleri CSS, HTML ve `js/menu.js` dosyalarında görülebilir. Fotoğraflar kategori bazında temsilidir, her ürünün gerçek fotoğrafı değildir. Başlık fontu Playfair Display, gövde fontu DM Sans; Google Fonts üzerinden SIL Open Font License kapsamında sunulur (https://fonts.google.com/). Haricî kaynaklar çevrimdışı ortamda yüklenmeyebilir.
+
+## Test durumu
+Canlı masaüstü ana sayfa ekran görüntüsü kullanıcı tarafından kontrol edildi. Mobil 375px/768px/1280px, tema, sepet, form, W3C ve Network/Console testleri henüz rapor kanıtlarıyla doğrulanmadı.
 
 ## Not
 Bu eğitim projesinde sipariş veya rezervasyon gerçek bir işletmeye iletilmez. Kayıtlar yalnızca ziyaretçinin tarayıcısında tutulur. Gerçek uygulamada sunucu tarafı doğrulama gereklidir.
