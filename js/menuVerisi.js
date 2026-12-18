@@ -588,24 +588,6 @@ export const urunler = [
     "gorselTemsili": true
   },
   {
-    "id": 64,
-    "ad": "Havuçlu Kek",
-    "kategori": "Tatlılar",
-    "fiyat": 240,
-    "emoji": "🍰",
-    "gorselKaynakUrun": "",
-    "gorselTemsili": true
-  },
-  {
-    "id": 65,
-    "ad": "Magnolia",
-    "kategori": "Tatlılar",
-    "fiyat": 255,
-    "emoji": "🍰",
-    "gorselKaynakUrun": "",
-    "gorselTemsili": true
-  },
-  {
     "id": 66,
     "ad": "Sufle",
     "kategori": "Tatlılar",
