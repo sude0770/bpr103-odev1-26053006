@@ -64,3 +64,15 @@
 .dark .contact-heading h1,.dark .contact-heading>p{color:#f4eee1}
 .dark .contact-panel form{background:#254c52;border-color:#4c777b}
 @media(max-width:767px){.contact-scene{padding:1.3rem .7rem}.contact-panel{padding:1.2rem}.contact-heading h1{font-size:2.6rem}.contact-info{padding:1.5rem}}
+
+/* Hakkımızda: iletişim ile ortak sahil arka planı */
+.about-scene{padding:clamp(2rem,5vw,5rem) 1rem}
+.about-panel{max-width:1150px;margin:0 auto;padding:clamp(1.4rem,4vw,3rem);background:rgba(255,253,247,.96);border:1px solid #ffffffb8;box-shadow:0 24px 80px #092d3b4d;backdrop-filter:blur(8px)}
+.about-panel>section+section{margin-top:3.5rem}
+.about-panel .story-layout{gap:clamp(1.5rem,4vw,3rem)}
+.about-panel .story-layout h1{font-size:clamp(2.4rem,4.5vw,4.2rem)}
+.about-panel .story-photo{min-height:300px;max-height:480px}
+.about-panel .cards article{background:#fffaf0}
+.dark .about-panel{background:rgba(28,67,74,.96);border-color:#56838a}
+.dark .about-panel .cards article{background:#2d5960;color:#fff}
+@media(max-width:767px){.about-scene{padding:1.3rem .7rem}.about-panel{padding:1.2rem}.about-panel>section+section{margin-top:2.3rem}.about-panel .story-photo{min-height:240px}}
