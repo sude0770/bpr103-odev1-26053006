@@ -76,3 +76,15 @@
 .dark .about-panel{background:rgba(28,67,74,.96);border-color:#56838a}
 .dark .about-panel .cards article{background:#2d5960;color:#fff}
 @media(max-width:767px){.about-scene{padding:1.3rem .7rem}.about-panel{padding:1.2rem}.about-panel>section+section{margin-top:2.3rem}.about-panel .story-photo{min-height:240px}}
+
+/* Menü: ortak sahil atmosferi, içerik kontrastı ve responsive düzen */
+.menu-scene{padding:clamp(2rem,5vw,5rem) 1rem}
+.menu-panel{max-width:1250px;margin:0 auto;padding:clamp(1.2rem,3vw,2.6rem);background:rgba(255,253,247,.97);border:1px solid #ffffffc7;box-shadow:0 24px 80px #092d3b4d;backdrop-filter:blur(8px)}
+.menu-panel .menu-intro{background:radial-gradient(ellipse at 50% 100%,#e5f3ed 0%,transparent 72%)}
+.menu-panel .cart{background:#eaf6f3}
+.menu-panel .urun-karti{background:#fffdf8}
+.dark .menu-panel{background:rgba(28,67,74,.97);border-color:#56838a}
+.dark .menu-panel .menu-intro{background:radial-gradient(ellipse at 50% 100%,#32636a 0%,transparent 72%)}
+.dark .menu-panel .cart{background:#2b5960}
+.dark .menu-panel .urun-karti{background:#2d5960}
+@media(max-width:767px){.menu-scene{padding:1.3rem .7rem}.menu-panel{padding:1rem}}
