@@ -9,7 +9,10 @@ const fotograflar={
 "Salatalar":"photo-1512621776951-a57141f2eefd",
 "Tatlılar":"photo-1488477181946-6428a0291777",
 "Atıştırmalıklar":"photo-1573080496219-bb080dd4f877",
-"Dondurma":"photo-1563805042-7684c019e1cb"
+"Dondurma":"photo-1563805042-7684c019e1cb",
+"Biralar":"photo-1535958636474-b021ee887b13",
+"Kokteyller":"photo-1536935338788846bb9981813",
+"Şaraplar":"photo-1510812431401-41d2bd2722f3"
 };
 const $=s=>document.querySelector(s);let kategori="Tümü",arama="";
 const filtre=$("#filtreler"),alan=$("#urunler");
