@@ -587,6 +587,118 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 315,
     "emoji": "🍨"
+  },
+  {
+    "id": 85,
+    "ad": "Efes Pilsen",
+    "kategori": "Biralar",
+    "fiyat": 190,
+    "emoji": "🍺"
+  },
+  {
+    "id": 86,
+    "ad": "Tuborg Gold",
+    "kategori": "Biralar",
+    "fiyat": 195,
+    "emoji": "🍺"
+  },
+  {
+    "id": 87,
+    "ad": "Corona",
+    "kategori": "Biralar",
+    "fiyat": 260,
+    "emoji": "🍺"
+  },
+  {
+    "id": 88,
+    "ad": "Bomonti Filtresiz",
+    "kategori": "Biralar",
+    "fiyat": 215,
+    "emoji": "🍺"
+  },
+  {
+    "id": 89,
+    "ad": "Heineken",
+    "kategori": "Biralar",
+    "fiyat": 250,
+    "emoji": "🍺"
+  },
+  {
+    "id": 90,
+    "ad": "Miller",
+    "kategori": "Biralar",
+    "fiyat": 245,
+    "emoji": "🍺"
+  },
+  {
+    "id": 91,
+    "ad": "Mojito",
+    "kategori": "Kokteyller",
+    "fiyat": 340,
+    "emoji": "🍸"
+  },
+  {
+    "id": 92,
+    "ad": "Margarita",
+    "kategori": "Kokteyller",
+    "fiyat": 360,
+    "emoji": "🍸"
+  },
+  {
+    "id": 93,
+    "ad": "Aperol Spritz",
+    "kategori": "Kokteyller",
+    "fiyat": 390,
+    "emoji": "🍸"
+  },
+  {
+    "id": 94,
+    "ad": "Piña Colada",
+    "kategori": "Kokteyller",
+    "fiyat": 375,
+    "emoji": "🍸"
+  },
+  {
+    "id": 95,
+    "ad": "Cosmopolitan",
+    "kategori": "Kokteyller",
+    "fiyat": 365,
+    "emoji": "🍸"
+  },
+  {
+    "id": 96,
+    "ad": "Espresso Martini",
+    "kategori": "Kokteyller",
+    "fiyat": 395,
+    "emoji": "🍸"
+  },
+  {
+    "id": 97,
+    "ad": "Kırmızı Şarap (Kadeh)",
+    "kategori": "Şaraplar",
+    "fiyat": 310,
+    "emoji": "🍷"
+  },
+  {
+    "id": 98,
+    "ad": "Beyaz Şarap (Kadeh)",
+    "kategori": "Şaraplar",
+    "fiyat": 310,
+    "emoji": "🍷"
+  },
+  {
+    "id": 99,
+    "ad": "Roze Şarap (Kadeh)",
+    "kategori": "Şaraplar",
+    "fiyat": 320,
+    "emoji": "🍷"
+  },
+  {
+    "id": 100,
+    "ad": "Köpüklü Şarap (Kadeh)",
+    "kategori": "Şaraplar",
+    "fiyat": 360,
+    "emoji": "🍷"
   }
 ];
-export const kategoriler = ["Sıcak Kahveler","Soğuk Kahveler","Çaylar","Serinleticiler","Kahvaltı","Sandviçler","Salatalar","Tatlılar","Atıştırmalıklar","Dondurma"];
+export const kategoriler = ["Sıcak Kahveler","Soğuk Kahveler","Çaylar","Serinleticiler","Kahvaltı","Sandviçler","Salatalar","Tatlılar","Atıştırmalıklar","Dondurma","Biralar","Kokteyller","Şaraplar"];
