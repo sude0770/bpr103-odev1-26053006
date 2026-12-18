@@ -95,3 +95,19 @@
 .menu-panel{max-width:1120px;background:rgba(255,253,247,.94)}
 .dark .menu-panel{background:rgba(28,67,74,.94)}
 @media(max-width:767px){.menu-scene{background-attachment:scroll;padding:1.4rem .9rem}.menu-panel{padding:1.1rem}}
+
+/* Golden Hour: premium kıyı kulübü marka kimliği */
+.site-header .logo{display:inline-flex;align-items:center;gap:.85rem;text-decoration:none;color:#204f55;min-width:0;font-size:inherit;line-height:1;flex-shrink:0}
+.brand-mark{position:relative;width:46px;height:46px;flex:0 0 46px;border:1.5px solid #c79b5b;border-radius:50%;display:block;overflow:hidden;background:linear-gradient(180deg,#fffbef,#f7e8c9)}
+.brand-sun{position:absolute;width:23px;height:23px;border-radius:50%;background:#d6a45b;left:10px;top:8px;box-shadow:0 0 0 3px #e9c88d30}
+.brand-horizon{position:absolute;left:6px;right:6px;top:25px;height:2px;background:#235e65;box-shadow:0 6px 0 #235e6590,0 12px 0 #235e654d;transform:rotate(-2deg)}
+.brand-type{display:flex;flex-direction:column;gap:.32rem;white-space:nowrap}
+.brand-name{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(1.35rem,2vw,1.72rem);letter-spacing:-.045em;line-height:1;color:#20545b}
+.brand-name em{font-style:italic;font-weight:500;color:#b88a48}
+.brand-subtitle{font-family:"Manrope",Arial,sans-serif;font-size:.54rem;font-weight:800;letter-spacing:.23em;color:#6d827e}
+.site-header .logo:hover .brand-name{color:#2e7880}
+.dark .site-header .logo .brand-name{color:#f7e9cc}
+.dark .site-header .logo .brand-name em{color:#efc98d}
+.dark .brand-subtitle{color:#b9d2cc}
+.dark .brand-mark{background:linear-gradient(180deg,#f7e7c4,#d4b980)}
+@media(max-width:430px){.site-header .logo{gap:.5rem}.brand-mark{width:38px;height:38px;flex-basis:38px}.brand-sun{left:8px;top:6px;width:20px;height:20px}.brand-horizon{left:5px;right:5px;top:21px}.brand-name{font-size:1.3rem}.brand-subtitle{font-size:.45rem;letter-spacing:.16em}}
