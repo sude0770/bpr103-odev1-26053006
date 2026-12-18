@@ -88,3 +88,10 @@
 .dark .menu-panel .cart{background:#2b5960}
 .dark .menu-panel .urun-karti{background:#2d5960}
 @media(max-width:767px){.menu-scene{padding:1.3rem .7rem}.menu-panel{padding:1rem}}
+
+/* Menü sahil fonu: doğrudan katman ve görünür çerçeve */
+.menu-scene{background:linear-gradient(135deg,rgba(12,64,76,.62),rgba(37,91,96,.30) 55%,rgba(203,128,82,.35)),url("https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1900&q=85") center/cover fixed no-repeat;background-color:#80b7c2;padding:clamp(2.5rem,5vw,5rem) clamp(1rem,5vw,5rem)}
+.menu-scene::before,.menu-scene::after{display:none}
+.menu-panel{max-width:1120px;background:rgba(255,253,247,.94)}
+.dark .menu-panel{background:rgba(28,67,74,.94)}
+@media(max-width:767px){.menu-scene{background-attachment:scroll;padding:1.4rem .9rem}.menu-panel{padding:1.1rem}}
