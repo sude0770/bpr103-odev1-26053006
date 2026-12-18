@@ -14,14 +14,14 @@
 - Yayın Adresi: https://sude0770.github.io/bpr103-odev1-26053006/
 
 ## Kafe hakkında
-Golden Hour, gün batımından ilham alan eğitim amaçlı hayali bir sahil kafesi web sitesidir. Menüde 13 kategoride 100 örnek ürün bulunur.
+Golden Hour, gün batımından ilham alan eğitim amaçlı hayali bir sahil kafesi web sitesidir. Menüde 13 kategoride 98 örnek ürün bulunur.
 
 ## Ekran görüntüleri
 Mobil ve masaüstü ekran görüntüleri test aşamasında `ekran-goruntuleri/` klasörüne eklenecektir.
 
 ## Özellikler
 - Dört sayfa ve mobil gezinme
-- 100 örnek ürün, 13 kategori, arama ve filtreleme
+- 98 örnek ürün, 13 kategori, arama ve filtreleme
 - Sepete ekleme, adet artırma/azaltma, sepeti temizleme
 - localStorage ile sepet, tema ve örnek rezervasyon kayıtları
 - Tarih ve kişi sayısı denetimli rezervasyon formu, talep iptali
