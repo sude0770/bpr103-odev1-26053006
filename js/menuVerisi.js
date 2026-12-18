@@ -16,8 +16,7 @@ export const urunler = [
     "kategori": "Sıcak Kahveler",
     "fiyat": 75,
     "emoji": "☕",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-001.webp",
-    "gorselKaynakUrun": "Espresso",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -36,8 +35,7 @@ export const urunler = [
     "kategori": "Sıcak Kahveler",
     "fiyat": 100,
     "emoji": "☕",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-002.webp",
-    "gorselKaynakUrun": "Americano",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -66,8 +64,7 @@ export const urunler = [
     "kategori": "Sıcak Kahveler",
     "fiyat": 130,
     "emoji": "☕",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-004.webp",
-    "gorselKaynakUrun": "Caffè Latte",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -86,8 +83,7 @@ export const urunler = [
     "kategori": "Sıcak Kahveler",
     "fiyat": 155,
     "emoji": "☕",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-006.webp",
-    "gorselKaynakUrun": "Mocha",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -96,8 +92,7 @@ export const urunler = [
     "kategori": "Soğuk Kahveler",
     "fiyat": 85,
     "emoji": "🧊",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-015.webp",
-    "gorselKaynakUrun": "Iced Americano",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -108,7 +103,7 @@ export const urunler = [
     "emoji": "🧊",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-013.webp",
     "gorselKaynakUrun": "Iced Latte",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 12,
@@ -118,7 +113,7 @@ export const urunler = [
     "emoji": "🧊",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-016.webp",
     "gorselKaynakUrun": "Iced Mocha",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 13,
@@ -136,8 +131,7 @@ export const urunler = [
     "kategori": "Soğuk Kahveler",
     "fiyat": 130,
     "emoji": "🧊",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-014.webp",
-    "gorselKaynakUrun": "Cold Brew",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -148,7 +142,7 @@ export const urunler = [
     "emoji": "🧊",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-017.webp",
     "gorselKaynakUrun": "Caramel Frappe",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 16,
@@ -156,8 +150,7 @@ export const urunler = [
     "kategori": "Soğuk Kahveler",
     "fiyat": 150,
     "emoji": "🧊",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-021.webp",
-    "gorselKaynakUrun": "Çikolatalı Milkshake",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -166,8 +159,7 @@ export const urunler = [
     "kategori": "Soğuk Kahveler",
     "fiyat": 160,
     "emoji": "🧊",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -178,7 +170,7 @@ export const urunler = [
     "emoji": "🫖",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-012.webp",
     "gorselKaynakUrun": "Demleme Çay",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 19,
@@ -233,7 +225,7 @@ export const urunler = [
     "emoji": "🫖",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-011.webp",
     "gorselKaynakUrun": "Chai Tea Latte",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 25,
@@ -250,8 +242,7 @@ export const urunler = [
     "kategori": "Serinleticiler",
     "fiyat": 120,
     "emoji": "🍋",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-018.webp",
-    "gorselKaynakUrun": "Ev Yapımı Limonata",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -260,8 +251,7 @@ export const urunler = [
     "kategori": "Serinleticiler",
     "fiyat": 135,
     "emoji": "🍋",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-019.webp",
-    "gorselKaynakUrun": "Çilekli Smoothie",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -270,8 +260,7 @@ export const urunler = [
     "kategori": "Serinleticiler",
     "fiyat": 145,
     "emoji": "🍋",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-018.webp",
-    "gorselKaynakUrun": "Ev Yapımı Limonata",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -299,8 +288,7 @@ export const urunler = [
     "kategori": "Serinleticiler",
     "fiyat": 175,
     "emoji": "🍋",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-019.webp",
-    "gorselKaynakUrun": "Çilekli Smoothie",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -309,8 +297,7 @@ export const urunler = [
     "kategori": "Serinleticiler",
     "fiyat": 190,
     "emoji": "🍋",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-024.webp",
-    "gorselKaynakUrun": "Velmora Sunset Mocktail",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -319,8 +306,7 @@ export const urunler = [
     "kategori": "Serinleticiler",
     "fiyat": 200,
     "emoji": "🍋",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-024.webp",
-    "gorselKaynakUrun": "Velmora Sunset Mocktail",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -338,8 +324,7 @@ export const urunler = [
     "kategori": "Kahvaltı",
     "fiyat": 140,
     "emoji": "🍳",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-025.webp",
-    "gorselKaynakUrun": "Velmora Serpme Kahvaltı",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -348,8 +333,7 @@ export const urunler = [
     "kategori": "Kahvaltı",
     "fiyat": 150,
     "emoji": "🍳",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-026.webp",
-    "gorselKaynakUrun": "Akdeniz Kahvaltı Tabağı",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -360,7 +344,7 @@ export const urunler = [
     "emoji": "🍳",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-030.webp",
     "gorselKaynakUrun": "Geleneksel Menemen",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 38,
@@ -368,8 +352,7 @@ export const urunler = [
     "kategori": "Kahvaltı",
     "fiyat": 175,
     "emoji": "🍳",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-032.webp",
-    "gorselKaynakUrun": "Üç Peynirli Omlet",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -378,8 +361,7 @@ export const urunler = [
     "kategori": "Kahvaltı",
     "fiyat": 185,
     "emoji": "🍳",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-032.webp",
-    "gorselKaynakUrun": "Üç Peynirli Omlet",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -388,8 +370,7 @@ export const urunler = [
     "kategori": "Kahvaltı",
     "fiyat": 195,
     "emoji": "🍳",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-031.webp",
-    "gorselKaynakUrun": "Sucuklu Yumurta",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -408,8 +389,7 @@ export const urunler = [
     "kategori": "Kahvaltı",
     "fiyat": 220,
     "emoji": "🍳",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-027.webp",
-    "gorselKaynakUrun": "Avokadolu Tost",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -418,8 +398,7 @@ export const urunler = [
     "kategori": "Kahvaltı",
     "fiyat": 230,
     "emoji": "🍳",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-034.webp",
-    "gorselKaynakUrun": "Tropikal Granola Bowl",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -428,8 +407,7 @@ export const urunler = [
     "kategori": "Sandviçler",
     "fiyat": 160,
     "emoji": "🥪",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-047.webp",
-    "gorselKaynakUrun": "Izgara Tavuklu Wrap",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -438,8 +416,7 @@ export const urunler = [
     "kategori": "Sandviçler",
     "fiyat": 170,
     "emoji": "🥪",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-045.webp",
-    "gorselKaynakUrun": "Velmora Club Sandwich",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -448,8 +425,7 @@ export const urunler = [
     "kategori": "Sandviçler",
     "fiyat": 180,
     "emoji": "🥪",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-048.webp",
-    "gorselKaynakUrun": "İtalyan Panini",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -458,8 +434,7 @@ export const urunler = [
     "kategori": "Sandviçler",
     "fiyat": 195,
     "emoji": "🥪",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-045.webp",
-    "gorselKaynakUrun": "Velmora Club Sandwich",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -468,8 +443,7 @@ export const urunler = [
     "kategori": "Sandviçler",
     "fiyat": 205,
     "emoji": "🥪",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-047.webp",
-    "gorselKaynakUrun": "Izgara Tavuklu Wrap",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -480,7 +454,7 @@ export const urunler = [
     "emoji": "🥪",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-047.webp",
     "gorselKaynakUrun": "Izgara Tavuklu Wrap",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 50,
@@ -490,7 +464,7 @@ export const urunler = [
     "emoji": "🥪",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-045.webp",
     "gorselKaynakUrun": "Velmora Club Sandwich",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 51,
@@ -498,8 +472,7 @@ export const urunler = [
     "kategori": "Sandviçler",
     "fiyat": 235,
     "emoji": "🥪",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-048.webp",
-    "gorselKaynakUrun": "İtalyan Panini",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -518,8 +491,7 @@ export const urunler = [
     "kategori": "Salatalar",
     "fiyat": 190,
     "emoji": "🥗",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-062.webp",
-    "gorselKaynakUrun": "Akdeniz Salatası",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -528,8 +500,7 @@ export const urunler = [
     "kategori": "Salatalar",
     "fiyat": 200,
     "emoji": "🥗",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-062.webp",
-    "gorselKaynakUrun": "Akdeniz Salatası",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -538,8 +509,7 @@ export const urunler = [
     "kategori": "Salatalar",
     "fiyat": 210,
     "emoji": "🥗",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-061.webp",
-    "gorselKaynakUrun": "Sezar Salata",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -548,8 +518,7 @@ export const urunler = [
     "kategori": "Salatalar",
     "fiyat": 225,
     "emoji": "🥗",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-063.webp",
-    "gorselKaynakUrun": "Avokado ve Kinoa Salatası",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -558,8 +527,7 @@ export const urunler = [
     "kategori": "Salatalar",
     "fiyat": 235,
     "emoji": "🥗",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-061.webp",
-    "gorselKaynakUrun": "Sezar Salata",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -568,8 +536,7 @@ export const urunler = [
     "kategori": "Salatalar",
     "fiyat": 245,
     "emoji": "🥗",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-065.webp",
-    "gorselKaynakUrun": "Burrata Salatası",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -578,8 +545,7 @@ export const urunler = [
     "kategori": "Salatalar",
     "fiyat": 255,
     "emoji": "🥗",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-062.webp",
-    "gorselKaynakUrun": "Akdeniz Salatası",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -590,7 +556,7 @@ export const urunler = [
     "emoji": "🍰",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-073.webp",
     "gorselKaynakUrun": "San Sebastian Cheesecake",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 61,
@@ -600,7 +566,7 @@ export const urunler = [
     "emoji": "🍰",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-074.webp",
     "gorselKaynakUrun": "İtalyan Tiramisu",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 62,
@@ -610,7 +576,7 @@ export const urunler = [
     "emoji": "🍰",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-075.webp",
     "gorselKaynakUrun": "Belçika Çikolatalı Brownie",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 63,
@@ -618,8 +584,7 @@ export const urunler = [
     "kategori": "Tatlılar",
     "fiyat": 230,
     "emoji": "🍰",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-078.webp",
-    "gorselKaynakUrun": "Lotus Cheesecake",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -628,8 +593,7 @@ export const urunler = [
     "kategori": "Tatlılar",
     "fiyat": 240,
     "emoji": "🍰",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-084.webp",
-    "gorselKaynakUrun": "Velmora Signature Dessert",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -638,8 +602,7 @@ export const urunler = [
     "kategori": "Tatlılar",
     "fiyat": 255,
     "emoji": "🍰",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-084.webp",
-    "gorselKaynakUrun": "Velmora Signature Dessert",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -650,7 +613,7 @@ export const urunler = [
     "emoji": "🍰",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-077.webp",
     "gorselKaynakUrun": "Çikolatalı Sufle",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 67,
@@ -658,8 +621,7 @@ export const urunler = [
     "kategori": "Tatlılar",
     "fiyat": 275,
     "emoji": "🍰",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-075.webp",
-    "gorselKaynakUrun": "Belçika Çikolatalı Brownie",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -668,8 +630,7 @@ export const urunler = [
     "kategori": "Tatlılar",
     "fiyat": 285,
     "emoji": "🍰",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-078.webp",
-    "gorselKaynakUrun": "Lotus Cheesecake",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -678,8 +639,7 @@ export const urunler = [
     "kategori": "Atıştırmalıklar",
     "fiyat": 215,
     "emoji": "🍟",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-066.webp",
-    "gorselKaynakUrun": "Trüflü Parmesan Patates",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -688,8 +648,7 @@ export const urunler = [
     "kategori": "Atıştırmalıklar",
     "fiyat": 230,
     "emoji": "🍟",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-066.webp",
-    "gorselKaynakUrun": "Trüflü Parmesan Patates",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -708,8 +667,7 @@ export const urunler = [
     "kategori": "Atıştırmalıklar",
     "fiyat": 250,
     "emoji": "🍟",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-068.webp",
-    "gorselKaynakUrun": "Crispy Chicken Bites",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -720,7 +678,7 @@ export const urunler = [
     "emoji": "🍟",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-069.webp",
     "gorselKaynakUrun": "Velmora Nachos",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 74,
@@ -728,8 +686,7 @@ export const urunler = [
     "kategori": "Atıştırmalıklar",
     "fiyat": 270,
     "emoji": "🍟",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-049.webp",
-    "gorselKaynakUrun": "Margherita Pizza",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -738,8 +695,7 @@ export const urunler = [
     "kategori": "Atıştırmalıklar",
     "fiyat": 285,
     "emoji": "🍟",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-072.webp",
-    "gorselKaynakUrun": "Velmora Royal Atıştırmalık Tabağı",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -748,8 +704,7 @@ export const urunler = [
     "kategori": "Atıştırmalıklar",
     "fiyat": 295,
     "emoji": "🍟",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-072.webp",
-    "gorselKaynakUrun": "Velmora Royal Atıştırmalık Tabağı",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -758,8 +713,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 235,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -768,8 +722,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 245,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -778,8 +731,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 260,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -788,8 +740,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 270,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -798,8 +749,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 280,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -808,8 +758,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 290,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -818,8 +767,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 300,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-082.webp",
-    "gorselKaynakUrun": "Tropikal Meyve Tabağı",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -828,8 +776,7 @@ export const urunler = [
     "kategori": "Dondurma",
     "fiyat": 315,
     "emoji": "🍨",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-083.webp",
-    "gorselKaynakUrun": "İtalyan Gelato",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -840,7 +787,7 @@ export const urunler = [
     "emoji": "🍺",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-085.webp",
     "gorselKaynakUrun": "Efes Pilsen 50 cl",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 86,
@@ -850,7 +797,7 @@ export const urunler = [
     "emoji": "🍺",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-088.webp",
     "gorselKaynakUrun": "Tuborg Gold 50 cl",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 87,
@@ -860,7 +807,7 @@ export const urunler = [
     "emoji": "🍺",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-091.webp",
     "gorselKaynakUrun": "Corona Extra 33 cl",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 88,
@@ -870,7 +817,7 @@ export const urunler = [
     "emoji": "🍺",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-087.webp",
     "gorselKaynakUrun": "Bomonti Filtresiz 50 cl",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 89,
@@ -880,7 +827,7 @@ export const urunler = [
     "emoji": "🍺",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-090.webp",
     "gorselKaynakUrun": "Heineken 33 cl",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 90,
@@ -888,8 +835,7 @@ export const urunler = [
     "kategori": "Biralar",
     "fiyat": 245,
     "emoji": "🍺",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-089.webp",
-    "gorselKaynakUrun": "Carlsberg 50 cl",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -900,7 +846,7 @@ export const urunler = [
     "emoji": "🍸",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-109.webp",
     "gorselKaynakUrun": "Classic Mojito",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 92,
@@ -910,7 +856,7 @@ export const urunler = [
     "emoji": "🍸",
     "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-110.webp",
     "gorselKaynakUrun": "Premium Margarita",
-    "gorselTemsili": true
+    "gorselTemsili": false
   },
   {
     "id": 93,
@@ -928,8 +874,7 @@ export const urunler = [
     "kategori": "Kokteyller",
     "fiyat": 375,
     "emoji": "🍸",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-117.webp",
-    "gorselKaynakUrun": "Tropical Pina Colada",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -938,8 +883,7 @@ export const urunler = [
     "kategori": "Kokteyller",
     "fiyat": 365,
     "emoji": "🍸",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-116.webp",
-    "gorselKaynakUrun": "Pornstar Martini",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -958,8 +902,7 @@ export const urunler = [
     "kategori": "Şaraplar",
     "fiyat": 310,
     "emoji": "🍷",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-097.webp",
-    "gorselKaynakUrun": "Kavaklıdere Selection Kırmızı 75 cl",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -968,8 +911,7 @@ export const urunler = [
     "kategori": "Şaraplar",
     "fiyat": 310,
     "emoji": "🍷",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-099.webp",
-    "gorselKaynakUrun": "Doluca Sarafin Chardonnay 75 cl",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -978,8 +920,7 @@ export const urunler = [
     "kategori": "Şaraplar",
     "fiyat": 320,
     "emoji": "🍷",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-100.webp",
-    "gorselKaynakUrun": "Kavaklıdere Egeo Rosé 75 cl",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   },
   {
@@ -988,8 +929,7 @@ export const urunler = [
     "kategori": "Şaraplar",
     "fiyat": 360,
     "emoji": "🍷",
-    "gorsel": "https://raw.githubusercontent.com/theardata7/bpr103-odev1-260053005/main/img/menu/urun-104.webp",
-    "gorselKaynakUrun": "Moët & Chandon Brut Impérial 75 cl",
+    "gorselKaynakUrun": "",
     "gorselTemsili": true
   }
 ];
