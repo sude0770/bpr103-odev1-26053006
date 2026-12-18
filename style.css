@@ -5,3 +5,32 @@
 @media(min-width:1024px){.menu-layout{grid-template-columns:minmax(0,1fr) 290px}}
 @media(max-width:480px){.hero{min-height:68vh}.hero h1{font-size:2.7rem}.logo{font-size:1.35rem}.site-header{gap:.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cards article{transition:none}}
+
+/* Golden Hour menü deneyimi v2 */
+.menu-intro{text-align:center;padding:clamp(1.2rem,4vw,3rem) 0 2rem;background:radial-gradient(ellipse at 50% 100%,#e9f5ee 0%,transparent 72%)}
+.menu-intro h1{font-size:clamp(2.6rem,5.5vw,5rem);max-width:850px;margin:1rem auto}
+.menu-intro .muted{font-size:1.05rem;max-width:600px;margin:0 auto}
+.menu-highlights{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem}
+.menu-highlights span{border:1px solid #d9e9df;border-radius:99px;background:#fffdf8;padding:.45rem .85rem;color:#416b68;font-size:.8rem;font-weight:600}
+.menu-toolbar{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:1rem}
+.menu-toolbar label{font-size:.85rem;font-weight:700;display:grid;gap:.35rem}
+.menu-toolbar select{width:min(100%,290px);padding:.6rem 2rem .6rem .8rem}
+.reset-button{background:transparent;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;font-weight:700}
+.reset-button:hover{background:var(--sand)}
+.filter-buttons{justify-content:flex-start;margin:1.3rem 0 2rem}
+.filter-buttons button{transition:background-color .18s,transform .18s}
+.filter-buttons button:hover{transform:translateY(-2px)}
+.urun-karti{transition:transform .2s ease,box-shadow .2s ease}
+.urun-karti:hover{transform:translateY(-4px);box-shadow:0 14px 32px #285d5b1c}
+.urun-karti .product-photo{aspect-ratio:5/4}
+.urun-karti .btn{width:calc(100% - 2rem)}
+.cart{position:relative}
+.cart h2{margin-top:.2rem}
+#sonuc-bilgi{font-size:.88rem;margin-top:-.4rem}
+:focus-visible{outline:3px solid #e3a76a;outline-offset:3px}
+.dark .menu-intro{background:radial-gradient(ellipse at 50% 100%,#32636a 0%,transparent 72%)}
+.dark .menu-highlights span{background:#2d5960;color:#fff;border-color:#537b78}
+.dark .reset-button{color:#ffd2b8}
+@media(min-width:1024px){.cart{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto}}
+@media(max-width:600px){.menu-toolbar{align-items:stretch}.menu-toolbar label,.menu-toolbar select{width:100%}.filter-buttons{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.8rem;scroll-snap-type:x proximity}.filter-buttons button{flex:0 0 auto;scroll-snap-align:start}.menu-highlights span{font-size:.72rem}.menu-intro{padding-top:.5rem}}
+@media(prefers-reduced-motion:reduce){.urun-karti,.filter-buttons button{transition:none}}
