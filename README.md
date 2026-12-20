@@ -7,7 +7,7 @@
 - Ödev No: 1
 - Ödev Adı: Sahil Kafesi Web Sitesi
 - Öğrenci Adı Soyadı: Sude Etyemez
-- Öğrenci No: 26053006
+- Öğrenci No: 260053006
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: sude0770
 - GitHub Repo Linki: https://github.com/sude0770/bpr103-odev1-26053006
@@ -40,3 +40,4 @@ Canlı masaüstü ana sayfa ekran görüntüsü kullanıcı tarafından kontrol 
 
 ## Not
 Bu eğitim projesinde sipariş veya rezervasyon gerçek bir işletmeye iletilmez. Kayıtlar yalnızca ziyaretçinin tarayıcısında tutulur. Gerçek uygulamada sunucu tarafı doğrulama gereklidir.
+
